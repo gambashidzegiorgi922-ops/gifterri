@@ -387,6 +387,7 @@ F.forEach(f=>{if(f[0]==="Ducati & Yamaha"||f[0]==="Kawasaki")f[2]="Moto"})}
 /*2026-12-25 Kawasaki Ninja H2R*/{const nm="Kawasaki Ninja H2R";if(!F.some(f=>f[0]===nm)){const k=F.findIndex(f=>f[0]==="Kawasaki");F.splice(k<0?F.length:k+1,0,[nm,nm,"Moto",["assets/g/h2r_0.jpg","assets/g/h2r_1.jpg","assets/g/h2r_2.jpg"],"","",""])}window.OOS=[...(window.OOS||[]),nm]}
 /*2026-12-25 BMW E30 stock*/{const b=F.find(f=>f[0]==="BMW M");if(b){const o=b[4];b[4]={toString:()=>String(o||"")+(L==="ka"?"<br><span style=\"color:#d4af37;font-weight:600\">BMW M3 E30 — მარაგშია 2 ცალი.</span>":"<br><span style=\"color:#d4af37;font-weight:600\">BMW M3 E30 — 2 in stock.</span>")}}}
 /*2026-12-25 UFC Champion stock*/window.STK=Object.assign(window.STK||{},{"UFC Champion":1});
+/*2026-12-26 AK47 stock: 1*/{const nm="AK47 — Deal Closer",k=F.find(f=>f[0]===nm);if(k){const o=k[4];k[4]={toString:()=>String(o||"")+'<span style="display:block;margin-top:10px;color:#d4af37;font-weight:600">'+(L==="ka"?"ოთხი ვაზნა. ერთი მფლობელი.<br>მარაგში მხოლოდ 1 ცალია.":"Four rounds. One owner.<br>Only 1 in stock.")+"</span>"};window.STK=Object.assign(window.STK||{},{[nm]:1})}}
 all();route();
 /* flying dollar bills: real 3D paper (flutter + tumble) */
 (function(){
