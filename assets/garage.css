@@ -65,3 +65,15 @@ html.gar .onb{background:#fff!important;box-shadow:-3px 0 0 #25f4ee,3px 0 0 #fe2
 html.gar #gcp{padding-top:clamp(26px,4vw,48px)}
 html.gar select.gls{color:#fff!important;border-color:rgba(37,244,238,.6)!important}
 html.gar header .logo img{filter:grayscale(1) brightness(2.2) drop-shadow(-.8px 0 #25f4ee) drop-shadow(.8px 0 #fe2c55)}
+/* ტელეფონი: გარაჟის ღილაკი ცალკე პანელზე, ფოტოს რომ არ ედებოდეს */
+@media(max-width:700px){
+.ctas{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.ctas .btn{grid-column:auto;padding:14px 6px!important;background-color:#0d0c0b}
+.hero .in .ctas .btn:not(.f){background:#0d0c0b}
+.eng{grid-column:1/-1;grid-row:auto;display:flex;align-items:center;gap:20px;margin-top:8px;padding:16px 18px;border-radius:16px;background:#0a0b0e;box-shadow:-2px 0 0 #25f4ee,2px 0 0 #fe2c55,0 14px 34px rgba(0,0,0,.65)}
+.eng-b{width:92px;height:92px;flex:none}
+.eng-b::before{inset:7px}.eng-b::after{inset:-6px}
+.eng-b b{font-size:17px}.eng-b em{font-size:11px;margin-top:5px}.eng-b i{width:22px;margin-bottom:7px}
+.eng small{flex:1;white-space:normal;font-size:20px;line-height:1.25;text-align:left}
+.eng::after{content:"";width:11px;height:11px;flex:none;border:solid #fff;border-width:2.5px 2.5px 0 0;transform:rotate(45deg);margin-right:6px}
+}
