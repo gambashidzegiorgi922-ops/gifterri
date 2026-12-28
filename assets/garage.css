@@ -77,3 +77,20 @@ html.gar header .logo img{filter:grayscale(1) brightness(2.2) drop-shadow(-.8px 
 .eng small{flex:1;white-space:normal;font-size:20px;line-height:1.25;text-align:left}
 .eng::after{content:"";width:11px;height:11px;flex:none;border:solid #fff;border-width:2.5px 2.5px 0 0;transform:rotate(45deg);margin-right:6px}
 }
+/* მთავარ გვერდზე ღილაკი შავ-ოქროსფერია; ნეონი მხოლოდ დაჭერის შემდეგ */
+.eng-b{box-shadow:0 0 18px rgba(212,175,55,.28),0 10px 26px rgba(0,0,0,.7)}
+.eng-b::after{border-color:transparent #d4af37 transparent #f6dc85}
+.eng small{color:#f6dc85;text-shadow:0 1px 6px #000}
+.eng:focus-visible{outline-color:#f6dc85}
+.eng.on .eng-b{box-shadow:-3px 0 18px rgba(37,244,238,.8),3px 0 18px rgba(254,44,85,.8),0 10px 26px rgba(0,0,0,.7)}
+.eng.on .eng-b::after{border-color:transparent #fe2c55 transparent #25f4ee}
+@media(max-width:700px){.eng{background:linear-gradient(100deg,#14110a,#0b0a08);box-shadow:inset 0 0 0 1px #d4af37,0 14px 34px rgba(0,0,0,.65)}.eng::after{border-color:#f6dc85}.eng.on{box-shadow:-2px 0 0 #25f4ee,2px 0 0 #fe2c55,0 14px 34px rgba(0,0,0,.65)}}
+/* გარაჟში ნეონი: მხოლოდ ლოგო, სათაური, არჩეული მარკა */
+html.gar{--g2:#fff;--g1:#8b9199;--g3:#fff;--line:rgba(255,255,255,.16)}
+html.gar .onb{background:#fff!important;box-shadow:none!important}
+html.gar .card span:not(.onb){color:#fff!important}
+html.gar .card small{color:#c3c8ce!important}
+html.gar .card:hover .fr{outline-color:#fff!important;border-color:#fff!important}
+html.gar #gcp .gsub{border-bottom:1px solid rgba(255,255,255,.22);border-image:none}
+html.gar select.gls{border-color:rgba(255,255,255,.35)!important}
+html.gar body{background:radial-gradient(90vw 70vh at -10% 0,rgba(37,244,238,.08),transparent 70%),radial-gradient(90vw 70vh at 110% 30%,rgba(254,44,85,.08),transparent 70%),#08090c;background-attachment:fixed}
