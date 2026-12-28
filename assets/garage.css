@@ -22,13 +22,14 @@ html[data-lx] .eng b{font-size:22px;letter-spacing:.01em}
 
 /* კოლექციის გვერდი */
 html.gar #gcp{padding-top:clamp(26px,4vw,48px)}
-html.gar #gcp .ghero{min-height:clamp(340px,42vw,520px);border-radius:0;border:1px solid rgba(212,175,55,.45);background:#080706}
-html.gar #gcp .ghero img{filter:brightness(.92) saturate(.92);object-position:50% 30%}
-html.gar #gcp .ghero::after{background:linear-gradient(to top,#080706 8%,rgba(8,7,6,.62) 32%,transparent 64%)}
-html.gar #gcp .ghero h1{font-family:"Cormorant Garamond","Noto Sans Georgian",serif!important;font-weight:600;text-transform:none;letter-spacing:.02em;line-height:1.25;font-size:clamp(44px,7vw,84px);background:linear-gradient(100deg,#d9b44a,#fff3c8 50%,#d9b44a);-webkit-background-clip:text;background-clip:text;color:transparent}
-html.gar:lang(ka) #gcp .ghero h1{font-size:clamp(28px,5vw,56px);font-weight:600}
-html.gar #gcp .ghero p{color:#d8ceb8;text-transform:none;letter-spacing:.02em;margin-top:6px}
-@media(min-width:760px){html.gar #gcp .ghero img{inset:0 0 0 auto;width:56%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}}
+/* სათაური ფოტოს გარეშე */
+html.gar #gcp .gbc2{margin-bottom:22px}
+html.gar #gcp .ghero{min-height:0;padding:0;margin:0 0 18px;border:0;border-radius:0;overflow:visible;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 58' fill='none' stroke-linecap='round'%3E%3Cdefs%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='0' x2='300' y1='0' y2='0'%3E%3Cstop offset='0' stop-color='%23d4af37' stop-opacity='.15'/%3E%3Cstop offset='.25' stop-color='%23d9b44a'/%3E%3Cstop offset='.5' stop-color='%23fff3c8'/%3E%3Cstop offset='.78' stop-color='%23d9b44a'/%3E%3Cstop offset='1' stop-color='%23d4af37' stop-opacity='.15'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath stroke='url(%23g)' stroke-width='2.4' d='M6 48C28 38 62 33 92 30 118 12 148 6 172 7 206 9 236 20 262 29 276 32 288 36 294 44'/%3E%3Cpath stroke='url(%23g)' stroke-width='1.4' d='M104 30C126 16 148 12.500 170 13 194 14 212 20 230 28'/%3E%3C/svg%3E") right center/clamp(120px,30vw,300px) auto no-repeat}
+html.gar #gcp .ghero img,html.gar #gcp .ghero::after{display:none}
+html.gar #gcp .ghero h1{font-family:"Cormorant Garamond","Noto Sans Georgian",serif!important;font-weight:600;text-transform:none;letter-spacing:.02em;line-height:1.25;font-size:clamp(42px,6vw,72px);width:fit-content;background:linear-gradient(100deg,#d9b44a,#fff3c8 50%,#d9b44a);-webkit-background-clip:text;background-clip:text;color:transparent}
+html.gar:lang(ka) #gcp .ghero h1{font-size:clamp(22px,4.4vw,48px)}
+html.gar[data-lx] #gcp .ghero h1{font-size:clamp(32px,5vw,64px)}
+html.gar #gcp .ghero p{color:#d8ceb8;text-transform:none;letter-spacing:.02em;margin-top:4px}
 #gcp .gsub{grid-column:1/-1;margin:26px 0 0;padding-bottom:12px;border-bottom:1px solid rgba(212,175,55,.4);font:600 clamp(26px,3vw,36px)/1.3 "Cormorant Garamond","Noto Sans Georgian",serif!important;color:#f1dba0;text-transform:none}
 :lang(ka) #gcp .gsub{font-size:clamp(19px,2.2vw,26px)!important}
 #gcp .gsub:first-child{margin-top:0}
@@ -43,10 +44,11 @@ html.gar #gcp .gmh,html.gar #gcp .gm{display:none}
 .brands button[aria-pressed=true]{color:#f6dc85;border-color:#d4af37;font-weight:700}
 .brands button:focus-visible{outline:1px solid #f6dc85;outline-offset:2px}
 @media(max-width:700px){.brands{flex-wrap:nowrap;gap:26px;overflow-x:auto;margin:0 -5vw 28px;padding:0 5vw;scrollbar-width:none}.brands::-webkit-scrollbar{display:none}.brands button{margin-bottom:0}}
-/* გარეკანი: Mercedes 300SL, მთლიანი ჩარჩო ჩანს, გაწელვისა და ჩამუქების გარეშე */
-html.gar #gcp .ghero img{filter:none;transform:none;animation:none;object-position:50% 60%}
-html.gar #gcp .ghero::after{background:linear-gradient(to top,#080706 5%,rgba(8,7,6,.72) 24%,transparent 46%)}
-@media(max-width:759px){html.gar #gcp .ghero{min-height:calc(119.700vw + 62px)}html.gar #gcp .ghero img{inset:0 0 auto;height:auto;aspect-ratio:3/4}html.gar #gcp .ghero::after{background:linear-gradient(to top,#080706 62px,rgba(8,7,6,.55) 130px,transparent 220px)}}
-@media(min-width:760px){html.gar #gcp .ghero{min-height:clamp(420px,46vw,600px)}html.gar #gcp .ghero img{width:52%}html.gar #gcp .ghero::after{background:linear-gradient(90deg,#080706 30%,transparent 62%)}}
 /* ფული მარკებსა და სათაურებს აღარ ეფარება */
 .brands,#gcp .gsub{position:relative;z-index:3;background:#0d0c0b}
+/* ზემოთ იგივე ნიშანი, რაც შესვლისას: კონტური და წარწერა ცენტრში */
+html.gar #gcp .ghero{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;background-position:50% 0;background-size:min(70vw,420px) auto;padding-top:calc(min(70vw,420px)*.193 + 16px);margin:10px 0 24px}
+html.gar #gcp .ghero h1{font-size:clamp(38px,5vw,60px)}
+html.gar:lang(ka) #gcp .ghero h1{font-size:clamp(23px,3.4vw,40px)}
+html.gar[data-lx] #gcp .ghero h1{font-size:clamp(32px,4.4vw,54px)}
+@media(min-width:900px){.brands{justify-content:center}}
