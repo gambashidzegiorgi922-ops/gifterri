@@ -21,7 +21,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png?v=2">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Playfair+Display:wght@800&family=Jost:wght@300;400&family=Noto+Serif+Georgian:wght@500;700&family=Noto+Sans+Georgian:wght@300;400;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Playfair+Display:wght@800&family=Jost:wght@300;400;600&family=Noto+Serif+Georgian:wght@500;700&family=Noto+Sans+Georgian:wght@300;400;800&display=swap">
 <style>
 :root{--bg:#0d0c0b;--ink:#f3ead7;--mute:#a79e8c;--g1:#8a6a1f;--g2:#d4af37;--g3:#fff3b0;--line:rgba(212,175,55,.28);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
@@ -148,6 +148,12 @@ footer{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap
 .hero h1.gold{font-family:"Cormorant Garamond","Playfair Display",serif;font-weight:700;letter-spacing:.06em;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.85) 50%,transparent 58%) 0 0/250% 100% no-repeat,linear-gradient(175deg,#8a6216 0%,#d9ac45 16%,#fff4c6 32%,#e8bd58 46%,#c9982f 56%,#f1cf74 72%,#fff6d6 84%,#a8781e 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0;animation:sweep 5s linear infinite;filter:drop-shadow(0 1px 0 #7a5512) drop-shadow(0 2px 3px rgba(0,0,0,.55)) drop-shadow(0 0 20px rgba(212,175,55,.3))}
 .hero h1.gold{display:inline-block;transform:skewX(-9deg);transform-origin:left bottom;padding-right:.08em}
 @media(prefers-reduced-motion:reduce){.hero h1.gold{animation:none}}
+/* მთავარი ღილაკები: მკაფიო ტექსტი */
+.hero .in .btn{font-weight:600;font-size:16px;padding:13px 24px;letter-spacing:.04em}
+.hero .in .btn.f{background:linear-gradient(100deg,#e3b94a,#f6dc85 50%,#e9c257);color:#0d0a02;box-shadow:0 4px 22px rgba(212,175,55,.35)}
+.hero .in .btn:not(.f){color:#f6dc85;border-color:#e3b94a;background:rgba(13,12,11,.55)}
+.hero .in .btn{margin-bottom:12px}
+@media(max-width:480px){.hero .in .btn{padding:13px 16px}:lang(ka) .hero .in .btn{font-size:15px;letter-spacing:.02em}}
 .lang{font:600 16px "Jost",sans-serif;letter-spacing:.08em;color:var(--mute);display:flex;align-items:center;gap:2px}.lang button{font:inherit;letter-spacing:inherit;padding:6px 8px;min-height:40px}.lang button:hover{color:var(--g3)}
 @media(max-width:760px){.lang{font-size:14px}.lang button{padding:6px 5px}}
 </style><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><style>#contact .row b{font-variant:normal!important}#contact .row b .gbr{font-size:1em!important;font-variant:normal!important;letter-spacing:inherit}@media(max-width:700px){#rows .car>.card{flex:0 0 80vw!important;width:80vw!important;min-width:80vw!important;max-width:none!important}#rows .card .fr{aspect-ratio:4/5!important;height:auto!important}}</style>
