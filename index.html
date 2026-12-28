@@ -398,7 +398,7 @@ F.forEach(f=>{if(f[0]==="Ducati & Yamaha"||f[0]==="Kawasaki")f[2]="Moto"})}
 /*garage: მანქანები და მოტო ცალკე გვერდზე*/{T.ka.gr="მანქანები და მოტო";T.en.gr="Cars & Moto";T.ka.cats.Garage="მანქანები და მოტო";T.en.cats.Garage="Cars & Moto";
 const GK=["Cars","CarKeys","Moto"],kd=f=>GK.find(k=>f[2]===k||(f.xc||[]).includes(k));F.forEach(f=>{if(kd(f))f.xc=[...(f.xc||[]),"Garage"]});
 }
-/*2026-12-28: გამეორებული და არარსებული ფოტოები მოცილებულია*/{const X={"Federal Reserve Note":["assets/g/frn_1.jpg"],"Bitcoin & $10K — Three Coins":["assets/g/new_i_3.jpg","assets/g/new_i_4.jpg"],"Glass Money Table":["assets/f65_6.jpg"]};F.forEach(f=>{const x=X[f[0]];if(x&&f[3])f[3]=f[3].filter(q=>!x.includes(q))})}
+/*2026-12-28: გამეორებული და არარსებული ფოტოები მოცილებულია*/{const X={"Federal Reserve Note":["assets/g/frn_1.jpg"],"Bitcoin & $10K — Three Coins":["assets/g/new_i_3.jpg","assets/g/new_i_4.jpg"],"Glass Money Table":["assets/f65_6.jpg"]};F.forEach(f=>{const x=X[f[0]];if(x&&f[3])f[3]=f[3].filter(q=>!x.includes(q));if(f[0]==="Federal Reserve Note")f[3]=["assets/g/frn_2.jpg","assets/g/frn_3.jpg","assets/g/frn_0.jpg"]})}
 all();route();
 /* flying dollar bills: real 3D paper (flutter + tumble) */
 (function(){
