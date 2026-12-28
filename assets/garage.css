@@ -43,3 +43,10 @@ html.gar #gcp .gmh,html.gar #gcp .gm{display:none}
 .brands button[aria-pressed=true]{color:#f6dc85;border-color:#d4af37;font-weight:700}
 .brands button:focus-visible{outline:1px solid #f6dc85;outline-offset:2px}
 @media(max-width:700px){.brands{flex-wrap:nowrap;gap:26px;overflow-x:auto;margin:0 -5vw 28px;padding:0 5vw;scrollbar-width:none}.brands::-webkit-scrollbar{display:none}.brands button{margin-bottom:0}}
+/* გარეკანი: Mercedes 300SL, მთლიანი ჩარჩო ჩანს, გაწელვისა და ჩამუქების გარეშე */
+html.gar #gcp .ghero img{filter:none;transform:none;animation:none;object-position:50% 60%}
+html.gar #gcp .ghero::after{background:linear-gradient(to top,#080706 5%,rgba(8,7,6,.72) 24%,transparent 46%)}
+@media(max-width:759px){html.gar #gcp .ghero{min-height:calc(119.700vw + 62px)}html.gar #gcp .ghero img{inset:0 0 auto;height:auto;aspect-ratio:3/4}html.gar #gcp .ghero::after{background:linear-gradient(to top,#080706 62px,rgba(8,7,6,.55) 130px,transparent 220px)}}
+@media(min-width:760px){html.gar #gcp .ghero{min-height:clamp(420px,46vw,600px)}html.gar #gcp .ghero img{width:52%}html.gar #gcp .ghero::after{background:linear-gradient(90deg,#080706 30%,transparent 62%)}}
+/* ფული მარკებსა და სათაურებს აღარ ეფარება */
+.brands,#gcp .gsub{position:relative;z-index:3;background:#0d0c0b}
